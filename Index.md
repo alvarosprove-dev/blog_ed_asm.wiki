@@ -1,1 +1,0 @@
-* [Dia 1:](https://github.com/alvarosprove-dev/blog_ed_asm/wiki/Primera-clase)
